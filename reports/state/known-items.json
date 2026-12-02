@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-02",
   "last_biweekly": "2026-05-04",
   "items": {
     "www.techradar.com/computing/virtual-reality-augmented-reality/xreal-aura-wired-android-xr-glasses-review": {
@@ -217,14 +217,6 @@
       "source_url": "https://developer.apple.com/news/releases/",
       "first_reported": "2026-08-18",
       "last_seen": "2026-09-09",
-      "category": "sdk"
-    },
-    "sdk_visionos_27_beta7_aug24_2026": {
-      "title": "AppleがvisionOS 27.0 beta 7 (24M5359a) を開発者向け公開 Vision Pro次期メジャー系の継続検証を前進",
-      "source_name": "Apple Developer",
-      "source_url": "https://developer.apple.com/news/releases/",
-      "first_reported": "2026-08-25",
-      "last_seen": "2026-09-02",
       "category": "sdk"
     },
     "sdk_visionos_27_beta8_aug31_2026": {
@@ -986,6 +978,14 @@
       "first_reported": "2026-11-30",
       "last_seen": "2026-11-30",
       "category": "regulation"
+    },
+    "smartanalyticsglobal.com/ai-smart-glasses-market-q3-2026-forecast/": {
+      "title": "SAGがQ3 2026のAIスマートグラス出荷20%増、Metaシェア82%と予測下方修正を公表",
+      "source_name": "Smart Analytics Global",
+      "source_url": "https://smartanalyticsglobal.com/ai-smart-glasses-market-q3-2026-forecast/",
+      "first_reported": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "category": "market"
     }
   }
 }
