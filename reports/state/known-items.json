@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "last_biweekly": "2026-05-04",
   "items": {
     "www.techradar.com/computing/virtual-reality-augmented-reality/xreal-aura-wired-android-xr-glasses-review": {
@@ -986,6 +986,22 @@
       "first_reported": "2026-12-02",
       "last_seen": "2026-12-02",
       "category": "market"
+    },
+    "group.mercedes-benz.com/technology/innovation/collaboration/ai-glasses.html": {
+      "title": "Mercedes-BenzとMetaがAIグラスをMB.OS車載体験へ統合する戦略提携を発表",
+      "source_name": "Mercedes-Benz Group",
+      "source_url": "https://group.mercedes-benz.com/technology/innovation/collaboration/ai-glasses.html",
+      "first_reported": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "category": "partnership"
+    },
+    "techxplore.com/news/2026-12-uk-parliament-smart-glasses-grounds.html": {
+      "title": "英国議会が敷地内でカメラ搭載スマートグラス等の使用を12月7日から禁止",
+      "source_name": "TechXplore / AFP",
+      "source_url": "https://techxplore.com/news/2026-12-uk-parliament-smart-glasses-grounds.html",
+      "first_reported": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "category": "regulation"
     }
   }
 }
