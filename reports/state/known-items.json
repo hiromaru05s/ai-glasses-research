@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "last_biweekly": "2026-05-04",
   "items": {
     "www.techradar.com/computing/virtual-reality-augmented-reality/xreal-aura-wired-android-xr-glasses-review": {
@@ -1002,6 +1002,30 @@
       "first_reported": "2026-12-03",
       "last_seen": "2026-12-03",
       "category": "regulation"
+    },
+    "newsroom.snap.com/specs-start-shipping-today": {
+      "title": "SnapのSPECS ARグラスが予約顧客向け出荷を開始、以後のオンライン注文は2027年出荷見込み",
+      "source_name": "Snap Newsroom",
+      "source_url": "https://newsroom.snap.com/specs-start-shipping-today",
+      "first_reported": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "category": "device"
+    },
+    "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate": {
+      "title": "GoogleがGemini 4 LiveとLive Translateを発表、Gemini搭載Intelligent Eyewearへ12月10日投入予定",
+      "source_name": "Google Blog",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "first_reported": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "category": "sdk"
+    },
+    "about.fb.com/de/news/2026/12/partnerschaft-meta-dbsv-unternehmertum": {
+      "title": "Metaがドイツ盲人・弱視者協会とUnternehmerTUMにAIグラスを提供し、アクセシビリティと長期介護の実証を開始",
+      "source_name": "Meta Newsroom Germany",
+      "source_url": "https://about.fb.com/de/news/2026/12/partnerschaft-meta-dbsv-unternehmertum/",
+      "first_reported": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "category": "partnership"
     }
   }
 }
