@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-08",
   "last_biweekly": "2026-05-04",
   "items": {
     "www.techradar.com/computing/virtual-reality-augmented-reality/xreal-aura-wired-android-xr-glasses-review": {
@@ -163,14 +163,6 @@
       "last_seen": "2026-09-25",
       "category": "device"
     },
-    "sdk_qualcomm_samsung_intelligent_eyewear_ar1_jul22_2026": {
-      "title": "QualcommがSamsung/GoogleのIntelligent EyewearにSnapdragon AR1 Gen 1採用を明示 Galaxy AIのスマホ・時計・眼鏡連携基盤を訴求",
-      "source_name": "Qualcomm",
-      "source_url": "https://www.qualcomm.com/news/releases/2026/07/qualcomm-and-samsung-expand-collaboration-with-snapdragon-poweri",
-      "first_reported": "2026-07-23",
-      "last_seen": "2026-09-05",
-      "category": "sdk"
-    },
     "device_snap_specs_launch_event_sep16_jul30_2026": {
       "title": "SnapがSPECSの次回公式launch eventを9月16日に設定 秋投入へ向けた次の発表節目を明示",
       "source_name": "Snap Newsroom",
@@ -186,30 +178,6 @@
       "first_reported": "2026-07-31",
       "last_seen": "2026-09-18",
       "category": "market"
-    },
-    "regulation_samsung_intelligent_eyewear_privacy_training_jul31_2026": {
-      "title": "SamsungがIntelligent Eyewearのprivacy設計を補足 音声/動画/画面共有データはAI学習に使わず LED遮断時や非装着時は録画停止",
-      "source_name": "Samsung Global Newsroom",
-      "source_url": "https://news.samsung.com/global/interview-galaxy-unpacked-july-2026-intelligent-eyewear-the-first-step-toward-the-next-mobile-ai-interface",
-      "first_reported": "2026-07-31",
-      "last_seen": "2026-09-05",
-      "category": "regulation"
-    },
-    "device_samsung_intelligent_eyewear_engineering_aug3_2026": {
-      "title": "SamsungがIntelligent Eyewearの技術詳細を公開 1回充電9時間・ケース7回超充電・約200件の特許出願を明示",
-      "source_name": "Samsung US Newsroom",
-      "source_url": "https://news.samsung.com/us/samsung-interview-galaxy-unpacked-july-2026-inside-engineering-intelligent-eyewear/",
-      "first_reported": "2026-08-06",
-      "last_seen": "2026-09-06",
-      "category": "device"
-    },
-    "partnership_meta_vision_ireland_rayban_meta_aug12_2026": {
-      "title": "MetaがVision Ireland向けにRay-Ban Meta 1.5万台を寄贈し 視覚障害者向け全国配布と対面トレーニングを開始",
-      "source_name": "Meta",
-      "source_url": "https://about.fb.com/news/2026/08/the-future-is-for-everyone-free-ai-glasses-for-every-blind-and-visually-impaired-adult-vision-ireland-supports/",
-      "first_reported": "2026-08-17",
-      "last_seen": "2026-09-06",
-      "category": "partnership"
     },
     "sdk_visionos_2661_aug17_2026": {
       "title": "AppleがvisionOS 26.6.1 (23O780) を公開し Vision Pro現行安定ラインのパッチ更新を継続",
@@ -251,22 +219,6 @@
       "last_seen": "2026-09-10",
       "category": "device"
     },
-    "device_gosight_p1_ifa_unveil_sep4_2026": {
-      "title": "GOSIGHTが双眼フルカラーAI+ARグラスP1を発表 ホットスワップ電源を採用",
-      "source_name": "GOSIGHT / GlobeNewswire",
-      "source_url": "https://www.globenewswire.com/news-release/2026/09/04/3356376/0/en/gosight-p1-moves-full-color-ar-into-continuous-use-with-binocular-display-and-seamless-battery-swapping.html",
-      "first_reported": "2026-09-05",
-      "last_seen": "2026-09-05",
-      "category": "device"
-    },
-    "partnership_lumus_quanta_waveguide_license_sep1_2026": {
-      "title": "LumusとQuantaが次世代ARグラス用薄型・低コストwaveguideの製造ライセンス契約を締結",
-      "source_name": "Lumus / PR Newswire",
-      "source_url": "https://www.prnewswire.com/news-releases/lumus-and-quanta-expand-manufacturing-partnership-with-licensing-agreement-for-next-generation-thinner-lower-cost-waveguides-for-ai-glasses-302866019.html",
-      "first_reported": "2026-09-05",
-      "last_seen": "2026-09-05",
-      "category": "partnership"
-    },
     "market_omdia_xr_headwear_shipments_1h26_sep3_2026": {
       "title": "Omdiaが1H26 XRヘッドウェア出荷190万台・前年比38.7%減 XRグラス構成比25.8%と発表",
       "source_name": "Omdia / Business Wire",
@@ -274,14 +226,6 @@
       "first_reported": "2026-09-05",
       "last_seen": "2026-09-09",
       "category": "market"
-    },
-    "www.tcl.com/hk/en/ifa": {
-      "title": "TCLがIFAでRayNeo GT MaxとiOの表示・AI機能を紹介",
-      "source_name": "TCL Global",
-      "source_url": "https://www.tcl.com/hk/en/ifa",
-      "first_reported": "2026-09-06",
-      "last_seen": "2026-09-07",
-      "category": "device"
     },
     "www.nasdaq.com/press-release/innovative-eyewear-inc-announces-q3-business-update-2026-09-03": {
       "title": "Innovative Eyewearが375店舗試験展開とアプリ更新を公表",
@@ -298,46 +242,6 @@
       "first_reported": "2026-09-07",
       "last_seen": "2026-09-14",
       "category": "market"
-    },
-    "www.ifa-berlin.com/de/pressemitteilungen/ifa2026-meta-cupra": {
-      "title": "MetaとCUPRAが視覚文脈と製品知識を使う車両案内デモを発表",
-      "source_name": "IFA Berlin",
-      "source_url": "https://www.ifa-berlin.com/de/pressemitteilungen/ifa2026-meta-cupra",
-      "first_reported": "2026-09-07",
-      "last_seen": "2026-09-07",
-      "category": "partnership"
-    },
-    "ifa.vporoom.com/2026-09-04-RayNeo-Showcases-Next-Generation-Cinematic-AR-and-AI-Smart-Glasses-at-IFA-2026-with-Dolby-and-Bang-Olufsen": {
-      "title": "RayNeoがiO・GTシリーズの価格と9月4日販売開始、日本展開を公表",
-      "source_name": "RayNeo / PRNewswire",
-      "source_url": "https://ifa.vporoom.com/2026-09-04-RayNeo-Showcases-Next-Generation-Cinematic-AR-and-AI-Smart-Glasses-at-IFA-2026-with-Dolby-and-Bang-Olufsen",
-      "first_reported": "2026-09-07",
-      "last_seen": "2026-09-07",
-      "category": "device"
-    },
-    "docs.qoder.com/mobile/glasses/rokid-ai-glasses": {
-      "title": "QoderがRokid・千問グラス向け音声タスク実行の公式手順を公開",
-      "source_name": "Qoder",
-      "source_url": "https://docs.qoder.com/mobile/glasses/rokid-ai-glasses",
-      "first_reported": "2026-09-07",
-      "last_seen": "2026-09-07",
-      "category": "sdk"
-    },
-    "developers.google.com/android/work/xr-management": {
-      "title": "Android XRの企業向け端末管理とEMM検証要件を公式資料で確認",
-      "source_name": "Google for Developers",
-      "source_url": "https://developers.google.com/android/work/xr-management",
-      "first_reported": "2026-09-08",
-      "last_seen": "2026-09-08",
-      "category": "sdk"
-    },
-    "www.biometricupdate.com/202609/meta-sued-over-alleged-facial-recognition-training-for-smart-glasses": {
-      "title": "MetaのNameTag向け顔データ利用を巡る米集団訴訟の提起を確認",
-      "source_name": "Biometric Update / 米連邦地裁提出訴状",
-      "source_url": "https://www.biometricupdate.com/202609/meta-sued-over-alleged-facial-recognition-training-for-smart-glasses",
-      "first_reported": "2026-09-08",
-      "last_seen": "2026-09-08",
-      "category": "regulation"
     },
     "about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/": {
       "title": "MetaがMuseを発表しAIグラス向け提供を予告",
@@ -1026,6 +930,22 @@
       "first_reported": "2026-12-04",
       "last_seen": "2026-12-04",
       "category": "partnership"
+    },
+    "prtimes.jp/main/html/rd/p/000000073.000030718.html": {
+      "title": "CellidがARグラス開発・導入の協業プログラムを公開、2027年2月ごろ本格活動開始予定",
+      "source_name": "Cellid株式会社（PR TIMES）",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000073.000030718.html",
+      "first_reported": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "category": "partnership"
+    },
+    "www.notebookcheck.net/Xiaomi-announces-new-Ray-Ban-Meta-smart-glasses-rival-with-two-frame-options.1470521.0.html": {
+      "title": "Xiaomi AI Glasses Proを12月10日に中国で発表予定、4K動画・視線追跡を公式ティーザーで案内",
+      "source_name": "Notebookcheck（Xiaomi公式告知を報道）",
+      "source_url": "https://www.notebookcheck.net/Xiaomi-announces-new-Ray-Ban-Meta-smart-glasses-rival-with-two-frame-options.1470521.0.html",
+      "first_reported": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "category": "device"
     }
   }
 }
