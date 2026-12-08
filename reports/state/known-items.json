@@ -946,6 +946,22 @@
       "first_reported": "2026-12-08",
       "last_seen": "2026-12-08",
       "category": "device"
+    },
+    "www.ithome.com.tw/pr/181073": {
+      "title": "QualcommがGanzin Technologyを買収、Snapdragon XRで視線追跡技術を強化",
+      "source_name": "Qualcomm Technologies（iThome掲載）",
+      "source_url": "https://www.ithome.com.tw/pr/181073",
+      "first_reported": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "category": "partnership"
+    },
+    "developer.apple.com/cn/news/releases/release-20261207c": {
+      "title": "AppleがvisionOS 27.3 RC（24N310）を開発者向けに公開",
+      "source_name": "Apple Developer",
+      "source_url": "https://developer.apple.com/cn/news/releases/release-20261207c/",
+      "first_reported": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "category": "sdk"
     }
   }
 }
