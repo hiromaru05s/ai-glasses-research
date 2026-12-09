@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "last_biweekly": "2026-05-04",
   "items": {
     "www.techradar.com/computing/virtual-reality-augmented-reality/xreal-aura-wired-android-xr-glasses-review": {
@@ -139,22 +139,6 @@
       "last_seen": "2026-09-13",
       "category": "sdk"
     },
-    "sdk_android_xr_jetpack_core_beta_aug18_2026": {
-      "title": "GoogleがJetpack XR SDK core librariesのbeta到達を告知し SceneCore/ARCore beta02とCompose alpha17・Projected alpha11の更新を整理",
-      "source_name": "Android Developers Blog",
-      "source_url": "https://android-developers.googleblog.com/2026/08/jetpack-xr-sdk-core-libraries-beta.html",
-      "first_reported": "2026-08-21",
-      "last_seen": "2026-09-09",
-      "category": "sdk"
-    },
-    "sdk_android_xr_glimmer_alpha18_aug26_2026": {
-      "title": "Android XR向けJetpack Compose Glimmerが1.0.0-alpha18公開 focused surface色指定追加やborder整理などUI APIを更新",
-      "source_name": "Android Developers",
-      "source_url": "https://developer.android.com/jetpack/androidx/releases/xr-glimmer",
-      "first_reported": "2026-08-27",
-      "last_seen": "2026-09-09",
-      "category": "sdk"
-    },
     "device_samsung_google_intelligent_eyewear_unpacked_jul22_2026": {
       "title": "Samsung/GoogleがGalaxy UnpackedでIntelligent Eyewearの追加2フレームとWear OSジェスチャ操作を公開 秋発売に向け体験詳細を前進",
       "source_name": "Samsung / Google Blog",
@@ -179,22 +163,6 @@
       "last_seen": "2026-09-18",
       "category": "market"
     },
-    "sdk_visionos_2661_aug17_2026": {
-      "title": "AppleがvisionOS 26.6.1 (23O780) を公開し Vision Pro現行安定ラインのパッチ更新を継続",
-      "source_name": "Apple Developer",
-      "source_url": "https://developer.apple.com/news/releases/",
-      "first_reported": "2026-08-18",
-      "last_seen": "2026-09-09",
-      "category": "sdk"
-    },
-    "sdk_visionos_27_beta8_aug31_2026": {
-      "title": "AppleがvisionOS 27.0 beta 8 (24M5361a) を開発者向け公開 Vision Pro次期メジャー系の継続検証を前進",
-      "source_name": "Apple Developer",
-      "source_url": "https://developer.apple.com/news/releases/?id=08312026e",
-      "first_reported": "2026-09-02",
-      "last_seen": "2026-09-09",
-      "category": "sdk"
-    },
     "market_xreal_aura_launch_credit_sold_out_priority_deposit_aug25_2026": {
       "title": "XREAL AURA公式ページでLaunch Credit完売とPriority Deposit導線を掲出し 予約フローが$199の次段階へ進んだ",
       "source_name": "XREAL",
@@ -218,14 +186,6 @@
       "first_reported": "2026-09-05",
       "last_seen": "2026-09-10",
       "category": "device"
-    },
-    "market_omdia_xr_headwear_shipments_1h26_sep3_2026": {
-      "title": "Omdiaが1H26 XRヘッドウェア出荷190万台・前年比38.7%減 XRグラス構成比25.8%と発表",
-      "source_name": "Omdia / Business Wire",
-      "source_url": "https://www.businesswire.com/news/home/20260903768294/en/",
-      "first_reported": "2026-09-05",
-      "last_seen": "2026-09-09",
-      "category": "market"
     },
     "www.nasdaq.com/press-release/innovative-eyewear-inc-announces-q3-business-update-2026-09-03": {
       "title": "Innovative Eyewearが375店舗試験展開とアプリ更新を公表",
@@ -257,14 +217,6 @@
       "source_url": "https://source.android.com/docs/security/bulletin/xr/2026/2026-09-01",
       "first_reported": "2026-09-09",
       "last_seen": "2026-09-13",
-      "category": "sdk"
-    },
-    "www.prnewswire.com/news-releases/memomind-one-opens-developer-access-announces-kiwear-as-first-sdk-partner-302865894.html": {
-      "title": "MemoMindがBLE公開計画とKiWear提携を発表",
-      "source_name": "XGIMI / MemoMind（PR Newswire）",
-      "source_url": "https://www.prnewswire.com/news-releases/memomind-one-opens-developer-access-announces-kiwear-as-first-sdk-partner-302865894.html",
-      "first_reported": "2026-09-09",
-      "last_seen": "2026-09-09",
       "category": "sdk"
     },
     "developer.android.com/jetpack/androidx/releases/xr-runtime": {
