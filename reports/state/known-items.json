@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-14",
   "last_biweekly": "2026-05-04",
   "items": {
     "www.techradar.com/computing/virtual-reality-augmented-reality/xreal-aura-wired-android-xr-glasses-review": {
@@ -16,7 +16,7 @@
       "source_name": "Samsung Global Newsroom",
       "source_url": "https://news.samsung.com/global/samsung-announces-december-release-for-intelligent-eyewear-bringing-a-smarter-way-to-see-the-world",
       "first_reported": "2026-11-13",
-      "last_seen": "2026-11-20",
+      "last_seen": "2026-12-14",
       "category": "device"
     },
     "www.globenewswire.com/news-release/2026/11/10/3399804/0/en/aroti-introduces-27-gram-r1-ai-ar-glasses-ahead-of-november-16-kickstarter-launch.html": {
@@ -107,38 +107,6 @@
       "last_seen": "2026-10-26",
       "category": "device"
     },
-    "sdk_android_xr_awe_tooling_updates_jun15_2026": {
-      "title": "Android XRがAWE向け開発更新 Jetpack Projected/Compose Glimmer改善とGeospatial API previewを案内",
-      "source_name": "Android Developers Blog",
-      "source_url": "https://android-developers.googleblog.com/2026/06/what-is-new-android-xr.html",
-      "first_reported": "2026-06-17",
-      "last_seen": "2026-09-10",
-      "category": "sdk"
-    },
-    "device_meta_glasses_essilorluxottica_launch_jun23_2026": {
-      "title": "MetaがEssilorLuxotticaと新ライン\"Meta Glasses\"を正式発売 26スタイル/$299起点/Muse Spark標準搭載で自社ブランド展開を拡大",
-      "source_name": "Meta Newsroom",
-      "source_url": "https://about.fb.com/news/2026/06/meta-essilorluxottica-partner-launch-meta-glasses/",
-      "first_reported": "2026-06-25",
-      "last_seen": "2026-09-10",
-      "category": "device"
-    },
-    "market_counterpoint_intelligent_eyewear_q1_2026_83pct_yoy_jun24_2026": {
-      "title": "CounterpointがQ1 2026インテリジェントアイウェア市場83%YoY成長を報告 Metaはsmart glasses市場で84%シェアを維持",
-      "source_name": "Counterpoint Research",
-      "source_url": "https://counterpointresearch.com/en/insights/intelligent-eyewear-up-yoy-driven-by-demand-q1-2026",
-      "first_reported": "2026-06-28",
-      "last_seen": "2026-09-14",
-      "category": "market"
-    },
-    "sdk_meta_ai_glasses_v26_release_notes_jul4_2026": {
-      "title": "MetaがAI glasses v26配信を案内 Muse SparkやDynamic photoに加えConversation Focus多地域展開と日本語/韓国語対応を正式公開",
-      "source_name": "Meta AI Glasses Help",
-      "source_url": "https://www.meta.com/help/ai-glasses/1809764829519902/",
-      "first_reported": "2026-07-04",
-      "last_seen": "2026-09-13",
-      "category": "sdk"
-    },
     "device_samsung_google_intelligent_eyewear_unpacked_jul22_2026": {
       "title": "Samsung/GoogleがGalaxy UnpackedでIntelligent Eyewearの追加2フレームとWear OSジェスチャ操作を公開 秋発売に向け体験詳細を前進",
       "source_name": "Samsung / Google Blog",
@@ -179,44 +147,12 @@
       "last_seen": "2026-09-17",
       "category": "device"
     },
-    "device_htc_vive_eagle_us_uk_eu_launch_sep3_2026": {
-      "title": "HTC VIVE Eagleが北米出荷開始 英国・欧州は9月21日出荷で499ドルから",
-      "source_name": "HTC VIVE / T3",
-      "source_url": "https://shop-us.vive.com/products/vive-eagle",
-      "first_reported": "2026-09-05",
-      "last_seen": "2026-09-10",
-      "category": "device"
-    },
-    "www.nasdaq.com/press-release/innovative-eyewear-inc-announces-q3-business-update-2026-09-03": {
-      "title": "Innovative Eyewearが375店舗試験展開とアプリ更新を公表",
-      "source_name": "Innovative Eyewear / PRNewswire (Nasdaq)",
-      "source_url": "https://www.nasdaq.com/press-release/innovative-eyewear-inc-announces-q3-business-update-2026-09-03",
-      "first_reported": "2026-09-06",
-      "last_seen": "2026-09-14",
-      "category": "market"
-    },
-    "www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/09/telekom-bringt-ray-ban-meta-glasses-in-ihre-shops": {
-      "title": "TelekomがRay-Ban Meta販売開始 店舗体験と分割払いを提供",
-      "source_name": "Deutsche Telekom",
-      "source_url": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/09/telekom-bringt-ray-ban-meta-glasses-in-ihre-shops",
-      "first_reported": "2026-09-07",
-      "last_seen": "2026-09-14",
-      "category": "market"
-    },
     "about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/": {
       "title": "MetaがMuseを発表しAIグラス向け提供を予告",
       "source_name": "Meta Newsroom",
       "source_url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
       "first_reported": "2026-09-09",
       "last_seen": "2026-09-24",
-      "category": "sdk"
-    },
-    "source.android.com/docs/security/bulletin/xr/2026/2026-09-01": {
-      "title": "Android XRの9月公報がHighの権限昇格脆弱性を掲載",
-      "source_name": "Android Open Source Project",
-      "source_url": "https://source.android.com/docs/security/bulletin/xr/2026/2026-09-01",
-      "first_reported": "2026-09-09",
-      "last_seen": "2026-09-13",
       "category": "sdk"
     },
     "developer.android.com/jetpack/androidx/releases/xr-runtime": {
@@ -251,30 +187,6 @@
       "last_seen": "2026-09-30",
       "category": "sdk"
     },
-    "www.prnewswire.com/news-releases/rokid-launches-aiui-studio-globally-at-ifa-berlin-2026-making-ai-glasses-creation-more-accessible-for-everyone-302873504.html": {
-      "title": "RokidがAIUI Studioのグローバル提供を発表",
-      "source_name": "Rokid（PR Newswire）",
-      "source_url": "https://www.prnewswire.com/news-releases/rokid-launches-aiui-studio-globally-at-ifa-berlin-2026-making-ai-glasses-creation-more-accessible-for-everyone-302873504.html",
-      "first_reported": "2026-09-10",
-      "last_seen": "2026-09-10",
-      "category": "sdk"
-    },
-    "prtimes.jp/main/html/rd/p/000000075.000111538.html": {
-      "title": "FUJIKONがSOUND GLASSの9月10日発売を告知",
-      "source_name": "FUJIKON HOLDINGS（PR TIMES）",
-      "source_url": "https://prtimes.jp/main/html/rd/p/000000075.000111538.html",
-      "first_reported": "2026-09-10",
-      "last_seen": "2026-09-10",
-      "category": "device"
-    },
-    "www.meta.com/en-gb/connect/agenda/": {
-      "title": "Meta ConnectがDisplay向けWebアプリとToolkitのセッションを掲載",
-      "source_name": "Meta",
-      "source_url": "https://www.meta.com/en-gb/connect/agenda/",
-      "first_reported": "2026-09-11",
-      "last_seen": "2026-09-11",
-      "category": "sdk"
-    },
     "www.apple.com/os/visionos/": {
       "title": "AppleがvisionOS 27の一般提供開始を公式ページで確認",
       "source_name": "Apple",
@@ -283,22 +195,6 @@
       "last_seen": "2026-09-16",
       "category": "sdk"
     },
-    "bastille.net/press-release/bastille-launches-only-software-to-locate-smart-glasses-in-secure-environments/": {
-      "title": "Bastilleがスマートグラスの検知・位置特定ソフトを発表",
-      "source_name": "Bastille Networks",
-      "source_url": "https://bastille.net/press-release/bastille-launches-only-software-to-locate-smart-glasses-in-secure-environments/",
-      "first_reported": "2026-09-11",
-      "last_seen": "2026-09-11",
-      "category": "other"
-    },
-    "www.prnewswire.com/news-releases/lumus-bolsters-global-supply-chain-in-china-with-crystal-optech-partnership-302873220.html": {
-      "title": "LumusがCrystal-Optechとの導波路製造契約を発表",
-      "source_name": "Lumus（PR Newswire）",
-      "source_url": "https://www.prnewswire.com/news-releases/lumus-bolsters-global-supply-chain-in-china-with-crystal-optech-partnership-302873220.html",
-      "first_reported": "2026-09-11",
-      "last_seen": "2026-09-11",
-      "category": "partnership"
-    },
     "jp.rokid.com/pages/rokid-ai-glasses-style": {
       "title": "Rokid Ai Glasses Styleが日本で公式オンライン限定販売を開始",
       "source_name": "Rokid Japan / Rokid（PR TIMES）",
@@ -306,46 +202,6 @@
       "first_reported": "2026-09-13",
       "last_seen": "2026-09-15",
       "category": "device"
-    },
-    "arxiv.org/abs/2609.08103": {
-      "title": "AVP-InspectがVision Proアプリの通信と開示の不一致を報告",
-      "source_name": "Xiongほか（arXiv）",
-      "source_url": "https://arxiv.org/abs/2609.08103",
-      "first_reported": "2026-09-13",
-      "last_seen": "2026-09-13",
-      "category": "other"
-    },
-    "www.altaregional.org/post/acrc-expands-meta-smart-glasses-pilot": {
-      "title": "ACRCがMetaグラスによる就労・生活支援の実証拡大を発表",
-      "source_name": "Alta California Regional Center",
-      "source_url": "https://www.altaregional.org/post/acrc-expands-meta-smart-glasses-pilot",
-      "first_reported": "2026-09-14",
-      "last_seen": "2026-09-14",
-      "category": "partnership"
-    },
-    "www.gmanetwork.com/news/scitech/technology/1001955/oslo-bans-smart-glasses-in-schools/story/": {
-      "title": "オスロの学校でスマートグラス禁止とAFPが報道",
-      "source_name": "AFP / GMA News Online",
-      "source_url": "https://www.gmanetwork.com/news/scitech/technology/1001955/oslo-bans-smart-glasses-in-schools/story/",
-      "first_reported": "2026-09-14",
-      "last_seen": "2026-09-14",
-      "category": "regulation"
-    },
-    "developer.apple.com/news/": {
-      "title": "AppleがvisionOS 27アプリ申請受付と翌4月のSDK要件を告知",
-      "source_name": "Apple Developer",
-      "source_url": "https://developer.apple.com/news/?id=k1mtkt1k",
-      "first_reported": "2026-09-14",
-      "last_seen": "2026-09-14",
-      "category": "sdk"
-    },
-    "www.thinkar.com/en/blogs/news/salesforce-headless-360-glassforce-softbank-world-2026": {
-      "title": "ThinkARがSalesforce連携の日本語業務デモを紹介",
-      "source_name": "ThinkAR",
-      "source_url": "https://www.thinkar.com/en/blogs/news/salesforce-headless-360-glassforce-softbank-world-2026",
-      "first_reported": "2026-09-14",
-      "last_seen": "2026-09-14",
-      "category": "partnership"
     },
     "about.fb.com/news/2026/09/introducing-meta-one-subscription-service-more-features-ai/": {
       "title": "Meta One正式発表、AIグラスへ今後拡張する方針を明示",
@@ -896,7 +752,7 @@
       "source_name": "Notebookcheck（Xiaomi公式告知を報道）",
       "source_url": "https://www.notebookcheck.net/Xiaomi-announces-new-Ray-Ban-Meta-smart-glasses-rival-with-two-frame-options.1470521.0.html",
       "first_reported": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-14",
       "category": "device"
     },
     "www.ithome.com.tw/pr/181073": {
@@ -914,6 +770,22 @@
       "first_reported": "2026-12-08",
       "last_seen": "2026-12-08",
       "category": "sdk"
+    },
+    "news.samsung.com/us/samsung-announces-u-s-release-intelligent-eyewear-bringing-smart-way-world": {
+      "title": "Samsung Intelligent Eyewearが米国で一般販売を開始、店頭デモも提供",
+      "source_name": "Samsung Newsroom US",
+      "source_url": "https://news.samsung.com/us/samsung-announces-u-s-release-intelligent-eyewear-bringing-smart-way-world/",
+      "first_reported": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "category": "device"
+    },
+    "www.mi.com/prod/xiaomi-ai-glasses-pro": {
+      "title": "Xiaomi AI Glasses Proが中国で販売開始、視線追跡・虹彩決済・4K撮影を搭載",
+      "source_name": "Xiaomi",
+      "source_url": "https://www.mi.com/prod/xiaomi-ai-glasses-pro",
+      "first_reported": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "category": "device"
     }
   }
 }
