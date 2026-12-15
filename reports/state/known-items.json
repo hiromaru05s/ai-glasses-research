@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-15",
   "last_biweekly": "2026-05-04",
   "items": {
     "www.techradar.com/computing/virtual-reality-augmented-reality/xreal-aura-wired-android-xr-glasses-review": {
@@ -115,14 +115,6 @@
       "last_seen": "2026-09-25",
       "category": "device"
     },
-    "device_snap_specs_launch_event_sep16_jul30_2026": {
-      "title": "SnapがSPECSの次回公式launch eventを9月16日に設定 秋投入へ向けた次の発表節目を明示",
-      "source_name": "Snap Newsroom",
-      "source_url": "https://newsroom.snap.com/specs-launch-date",
-      "first_reported": "2026-07-31",
-      "last_seen": "2026-09-16",
-      "category": "device"
-    },
     "market_xreal_aura_founder_pass_sold_out_jul31_2026": {
       "title": "XREAL AURA公式ページがFounder Priority Pass 2,000枠の36時間完売を掲出 Founder向けdepositも$299で明示",
       "source_name": "XREAL",
@@ -187,38 +179,6 @@
       "last_seen": "2026-09-30",
       "category": "sdk"
     },
-    "www.apple.com/os/visionos/": {
-      "title": "AppleがvisionOS 27の一般提供開始を公式ページで確認",
-      "source_name": "Apple",
-      "source_url": "https://www.apple.com/os/visionos/",
-      "first_reported": "2026-09-11",
-      "last_seen": "2026-09-16",
-      "category": "sdk"
-    },
-    "jp.rokid.com/pages/rokid-ai-glasses-style": {
-      "title": "Rokid Ai Glasses Styleが日本で公式オンライン限定販売を開始",
-      "source_name": "Rokid Japan / Rokid（PR TIMES）",
-      "source_url": "https://jp.rokid.com/pages/rokid-ai-glasses-style",
-      "first_reported": "2026-09-13",
-      "last_seen": "2026-09-15",
-      "category": "device"
-    },
-    "about.fb.com/news/2026/09/introducing-meta-one-subscription-service-more-features-ai/": {
-      "title": "Meta One正式発表、AIグラスへ今後拡張する方針を明示",
-      "source_name": "Meta Newsroom",
-      "source_url": "https://about.fb.com/news/2026/09/introducing-meta-one-subscription-service-more-features-ai/",
-      "first_reported": "2026-09-16",
-      "last_seen": "2026-09-16",
-      "category": "market"
-    },
-    "support.apple.com/en-us/148831": {
-      "title": "visionOS 27が企業向け管理・再登録・消去ポリシーを更新",
-      "source_name": "Apple Support",
-      "source_url": "https://support.apple.com/en-us/148831",
-      "first_reported": "2026-09-16",
-      "last_seen": "2026-09-16",
-      "category": "sdk"
-    },
     "www.globenewswire.com/news-release/2026/09/15/3362083/0/en/dimenso-raises-650-000-to-bring-physical-ai-and-smart-glasses-to-life-sciences-laboratories.html": {
       "title": "Dimensoが研究室向けAIグラス基盤の拡大へ65万ドル調達",
       "source_name": "Dimenso Technologies（GlobeNewswire）",
@@ -226,22 +186,6 @@
       "first_reported": "2026-09-16",
       "last_seen": "2026-09-17",
       "category": "market"
-    },
-    "us.engoeyewear.com/products/engo3-cyclist-photochromic": {
-      "title": "ENGOがVariaレーダー連携の自転車向けHUDを販売",
-      "source_name": "ENGO / Auganix / Stuff",
-      "source_url": "https://us.engoeyewear.com/products/engo3-cyclist-photochromic",
-      "first_reported": "2026-09-16",
-      "last_seen": "2026-09-16",
-      "category": "device"
-    },
-    "www.investing.com/news/stock-market-news/meta-plans-to-launch-camerafree-smart-glasses-for-fall-the-information-reports-4902737": {
-      "title": "MetaがカメラなしLunaを今秋投入予定との未確認報道",
-      "source_name": "Reuters（Investing.com、The Information報道を引用）",
-      "source_url": "https://www.investing.com/news/stock-market-news/meta-plans-to-launch-camerafree-smart-glasses-for-fall-the-information-reports-4902737",
-      "first_reported": "2026-09-16",
-      "last_seen": "2026-09-16",
-      "category": "device"
     },
     "newsroom.snap.com/making-computing-more-human-with-specs": {
       "title": "SnapがSPECS通信ケースと体験会、通信料金を発表",
@@ -786,6 +730,14 @@
       "first_reported": "2026-12-14",
       "last_seen": "2026-12-14",
       "category": "device"
+    },
+    "developer.apple.com/news/releases/visionos-273-24n311-dec14-2026": {
+      "title": "AppleがvisionOS 27.3（24N311）を正式公開、Vision Pro向けセキュリティ修正を配布",
+      "source_name": "Apple Developer / Apple Support",
+      "source_url": "https://developer.apple.com/news/releases/",
+      "first_reported": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "category": "sdk"
     }
   }
 }
