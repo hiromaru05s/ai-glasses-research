@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-21",
   "last_biweekly": "2026-05-04",
   "items": {
     "www.techradar.com/computing/virtual-reality-augmented-reality/xreal-aura-wired-android-xr-glasses-review": {
@@ -83,14 +83,6 @@
       "last_seen": "2026-09-26",
       "category": "partnership"
     },
-    "device_snap_specs_consumer_preorder_jun16_2026": {
-      "title": "Snapがconsumer向けARグラスSpecsを正式予約開始 $2,195で今秋米英仏へ出荷予定",
-      "source_name": "Snap Newsroom",
-      "source_url": "https://newsroom.snap.com/introducing-specs-augmented-reality-glasses",
-      "first_reported": "2026-06-17",
-      "last_seen": "2026-09-17",
-      "category": "device"
-    },
     "device_xreal_aura_reservations_open_jun16_2026": {
       "title": "XREAL AURAが予約開始 70度OSTとGemini搭載のAndroid XR有線グラスを今秋投入 予約$99/本体上限$1,500",
       "source_name": "XREAL / Google Blog",
@@ -115,14 +107,6 @@
       "last_seen": "2026-09-25",
       "category": "device"
     },
-    "market_xreal_aura_founder_pass_sold_out_jul31_2026": {
-      "title": "XREAL AURA公式ページがFounder Priority Pass 2,000枠の36時間完売を掲出 Founder向けdepositも$299で明示",
-      "source_name": "XREAL",
-      "source_url": "https://www.xreal.com/aura",
-      "first_reported": "2026-07-31",
-      "last_seen": "2026-09-18",
-      "category": "market"
-    },
     "market_xreal_aura_launch_credit_sold_out_priority_deposit_aug25_2026": {
       "title": "XREAL AURA公式ページでLaunch Credit完売とPriority Deposit導線を掲出し 予約フローが$199の次段階へ進んだ",
       "source_name": "XREAL",
@@ -130,14 +114,6 @@
       "first_reported": "2026-08-25",
       "last_seen": "2026-09-30",
       "category": "market"
-    },
-    "device_meta_glasses_japan_launch_aug26_2026": {
-      "title": "Meta Glassesが日本で50600円から販売開始 26スタイルと度付きレンズに対応",
-      "source_name": "Meta",
-      "source_url": "https://about.fb.com/ja/news/2026/08/meta-glasses-launch-in-japan/",
-      "first_reported": "2026-09-05",
-      "last_seen": "2026-09-17",
-      "category": "device"
     },
     "about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/": {
       "title": "MetaがMuseを発表しAIグラス向け提供を予告",
@@ -179,14 +155,6 @@
       "last_seen": "2026-09-30",
       "category": "sdk"
     },
-    "www.globenewswire.com/news-release/2026/09/15/3362083/0/en/dimenso-raises-650-000-to-bring-physical-ai-and-smart-glasses-to-life-sciences-laboratories.html": {
-      "title": "Dimensoが研究室向けAIグラス基盤の拡大へ65万ドル調達",
-      "source_name": "Dimenso Technologies（GlobeNewswire）",
-      "source_url": "https://www.globenewswire.com/news-release/2026/09/15/3362083/0/en/dimenso-raises-650-000-to-bring-physical-ai-and-smart-glasses-to-life-sciences-laboratories.html",
-      "first_reported": "2026-09-16",
-      "last_seen": "2026-09-17",
-      "category": "market"
-    },
     "newsroom.snap.com/making-computing-more-human-with-specs": {
       "title": "SnapがSPECS通信ケースと体験会、通信料金を発表",
       "source_name": "Snap Newsroom",
@@ -210,62 +178,6 @@
       "first_reported": "2026-09-17",
       "last_seen": "2026-09-25",
       "category": "partnership"
-    },
-    "ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/09/enabling-technology-for-good/": {
-      "title": "英国ICOがスマートグラスの透明性と包摂的な保護設計に見解",
-      "source_name": "ICO",
-      "source_url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/09/enabling-technology-for-good/",
-      "first_reported": "2026-09-18",
-      "last_seen": "2026-09-18",
-      "category": "regulation"
-    },
-    "www.itnews.com.au/news/australia-considers-banning-the-use-of-smart-glasses-in-government-buildings-629007": {
-      "title": "豪政府が録画対応グラスの政府職場での禁止を検討",
-      "source_name": "Reuters / iTnews",
-      "source_url": "https://www.itnews.com.au/news/australia-considers-banning-the-use-of-smart-glasses-in-government-buildings-629007",
-      "first_reported": "2026-09-18",
-      "last_seen": "2026-09-18",
-      "category": "regulation"
-    },
-    "www.itnews.com.au/news/optus-may-ban-smart-glasses-in-stores-offices-628995": {
-      "title": "Optusが店舗・オフィスでのグラス利用ルールを検討",
-      "source_name": "iTnews",
-      "source_url": "https://www.itnews.com.au/news/optus-may-ban-smart-glasses-in-stores-offices-628995",
-      "first_reported": "2026-09-18",
-      "last_seen": "2026-09-18",
-      "category": "regulation"
-    },
-    "english.scio.gov.cn/pressroom/2026-09/20/content_118705061.html": {
-      "title": "中国の主要プラットフォームでスマートグラス販売が前年比120%増",
-      "source_name": "新華社 / 中国国務院新聞弁公室",
-      "source_url": "https://english.scio.gov.cn/pressroom/2026-09/20/content_118705061.html",
-      "first_reported": "2026-09-21",
-      "last_seen": "2026-09-21",
-      "category": "market"
-    },
-    "www.idc.com/resource-center/blog/smart-glasses-growth-cools-to-35-as-meta-doubles-down-on-distribution/": {
-      "title": "IDCがQ2のXRヘッドセット・グラス出荷35.3%増を公表",
-      "source_name": "IDC",
-      "source_url": "https://www.idc.com/resource-center/blog/smart-glasses-growth-cools-to-35-as-meta-doubles-down-on-distribution/",
-      "first_reported": "2026-09-21",
-      "last_seen": "2026-09-21",
-      "category": "market"
-    },
-    "admin.korea.kr/briefing/pressReleaseView.do": {
-      "title": "韓国がAIイン・グラス研究開発事業と70超機関のフォーラムを公表",
-      "source_name": "韓国科学技術情報通信部 / 政策ブリーフィング",
-      "source_url": "https://admin.korea.kr/briefing/pressReleaseView.do?gubun=pressRelease&newsId=156781734",
-      "first_reported": "2026-09-21",
-      "last_seen": "2026-09-21",
-      "category": "partnership"
-    },
-    "www.abc.net.au/news/2026-09-22/smart-glasses-testing-security-flaws-exposing-data/107137552": {
-      "title": "ABCの委託試験が廉価グラス2製品の認証・データ保護問題を報告",
-      "source_name": "ABC News",
-      "source_url": "https://www.abc.net.au/news/2026-09-22/smart-glasses-testing-security-flaws-exposing-data/107137552",
-      "first_reported": "2026-09-22",
-      "last_seen": "2026-09-22",
-      "category": "other"
     },
     "developer.apple.com/documentation/visionos-release-notes/visionos-27_2-release-notes": {
       "title": "AppleがvisionOS 27.2 beta 2（24N5093f）を公開",
@@ -738,6 +650,38 @@
       "first_reported": "2026-12-15",
       "last_seen": "2026-12-15",
       "category": "sdk"
+    },
+    "techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/": {
+      "title": "Meta AIグラス向けMuseが米国でベータ提供開始",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "first_reported": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "category": "sdk"
+    },
+    "support.google.com/android-xr/thread/481390851/see-what%E2%80%99s-new-on-xreal-aura-december-2026-update": {
+      "title": "XREAL AURAの12月更新で手追跡などを改善",
+      "source_name": "Android XR Community",
+      "source_url": "https://support.google.com/android-xr/thread/481390851/see-what%E2%80%99s-new-on-xreal-aura-december-2026-update?hl=en",
+      "first_reported": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "category": "sdk"
+    },
+    "developer.apple.com/news/releases/visionos-274-beta-24n5531g-dec15-2026": {
+      "title": "AppleがvisionOS 27.4開発者ベータを公開",
+      "source_name": "Apple Developer",
+      "source_url": "https://developer.apple.com/news/releases/?id=12152025c",
+      "first_reported": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "category": "sdk"
+    },
+    "www.tomsguide.com/computing/smart-glasses/exclusive-whats-the-next-big-leap-vitures-new-head-of-communications-drops-big-hints-on-the-future-of-xr-glasses-and-ces-2027": {
+      "title": "VitureがAndroid XRの積極的検討を明言",
+      "source_name": "Tom’s Guide",
+      "source_url": "https://www.tomsguide.com/computing/smart-glasses/exclusive-whats-the-next-big-leap-vitures-new-head-of-communications-drops-big-hints-on-the-future-of-xr-glasses-and-ces-2027",
+      "first_reported": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "category": "device"
     }
   }
 }
