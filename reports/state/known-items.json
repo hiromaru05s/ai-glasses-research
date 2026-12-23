@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "last_biweekly": "2026-05-04",
   "items": {
     "www.techradar.com/computing/virtual-reality-augmented-reality/xreal-aura-wired-android-xr-glasses-review": {
@@ -115,14 +115,6 @@
       "last_seen": "2026-09-30",
       "category": "market"
     },
-    "about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/": {
-      "title": "MetaがMuseを発表しAIグラス向け提供を予告",
-      "source_name": "Meta Newsroom",
-      "source_url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
-      "first_reported": "2026-09-09",
-      "last_seen": "2026-09-24",
-      "category": "sdk"
-    },
     "developer.android.com/jetpack/androidx/releases/xr-runtime": {
       "title": "Android XRコア3ライブラリがrc01へ Runtime次期alphaも公開",
       "source_name": "Android Developers",
@@ -193,22 +185,6 @@
       "source_url": "https://about.fb.com/news/2026/09/introducing-ray-ban-meta-audio-glasses-new-styles-plus-muse/",
       "first_reported": "2026-09-24",
       "last_seen": "2026-10-19",
-      "category": "device"
-    },
-    "about.fb.com/news/2026/09/new-features-for-meta-ray-ban-display-navigation-hologram/": {
-      "title": "Meta DisplayがExplore・ナビ更新と5市場への拡大を発表",
-      "source_name": "Meta Newsroom",
-      "source_url": "https://about.fb.com/news/2026/09/new-features-for-meta-ray-ban-display-navigation-hologram/",
-      "first_reported": "2026-09-24",
-      "last_seen": "2026-09-24",
-      "category": "device"
-    },
-    "about.fb.com/news/2026/09/introducing-meta-vr-glasses-3d-movies-immersive-live-sports-100-grams/": {
-      "title": "Meta VR Glassesが2027年春・1299.99ドル発売を予告",
-      "source_name": "Meta Newsroom",
-      "source_url": "https://about.fb.com/news/2026/09/introducing-meta-vr-glasses-3d-movies-immersive-live-sports-100-grams/",
-      "first_reported": "2026-09-24",
-      "last_seen": "2026-09-24",
       "category": "device"
     },
     "developer.android.com/jetpack/androidx/releases/xr-compose": {
@@ -544,7 +520,7 @@
       "source_name": "Smart Analytics Global",
       "source_url": "https://smartanalyticsglobal.com/ai-smart-glasses-market-q3-2026-forecast/",
       "first_reported": "2026-12-02",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-23",
       "category": "market"
     },
     "group.mercedes-benz.com/technology/innovation/collaboration/ai-glasses.html": {
@@ -648,7 +624,7 @@
       "source_name": "TechCrunch",
       "source_url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
       "first_reported": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-23",
       "category": "sdk"
     },
     "support.google.com/android-xr/thread/481390851/see-what%E2%80%99s-new-on-xreal-aura-december-2026-update": {
@@ -656,7 +632,7 @@
       "source_name": "Android XR Community",
       "source_url": "https://support.google.com/android-xr/thread/481390851/see-what%E2%80%99s-new-on-xreal-aura-december-2026-update?hl=en",
       "first_reported": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-23",
       "category": "sdk"
     },
     "developer.apple.com/news/releases/visionos-274-beta-24n5531g-dec15-2026": {
@@ -705,6 +681,30 @@
       "source_url": "https://techxplore.com/news/2026-12-ai-analysis-smart-glasses-video.html",
       "first_reported": "2026-12-22",
       "last_seen": "2026-12-22",
+      "category": "market"
+    },
+    "www.t3.com/tech/vr/samsung-still-has-its-sights-on-smart-glasses-with-a-display-reportedly-aiming-for-october-2027-release": {
+      "title": "Samsungの表示搭載グラスは2027年10月発売目標との未確認報道",
+      "source_name": "T3",
+      "source_url": "https://www.t3.com/tech/vr/samsung-still-has-its-sights-on-smart-glasses-with-a-display-reportedly-aiming-for-october-2027-release",
+      "first_reported": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "category": "device"
+    },
+    "gmteight.com/flash/detail/1670102": {
+      "title": "IDC調査としてQ3世界スマートグラス出荷408.5万台・前年比7.9%減と報道",
+      "source_name": "GMT EIGHT（IDC調査の二次報道）",
+      "source_url": "https://gmteight.com/flash/detail/1670102",
+      "first_reported": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "category": "market"
+    },
+    "counterpointresearch.com/en/reports/global-smart-glasses-country-shipments-q3-2026tracker-q2-2026": {
+      "title": "CounterpointがQ3スマートグラス出荷の前年比48%増を公表",
+      "source_name": "Counterpoint Research",
+      "source_url": "https://counterpointresearch.com/en/reports/global-smart-glasses-country-shipments-q3-2026tracker-q2-2026",
+      "first_reported": "2026-12-23",
+      "last_seen": "2026-12-23",
       "category": "market"
     }
   }
