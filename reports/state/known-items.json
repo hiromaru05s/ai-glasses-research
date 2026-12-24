@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "last_biweekly": "2026-05-04",
   "items": {
     "www.techradar.com/computing/virtual-reality-augmented-reality/xreal-aura-wired-android-xr-glasses-review": {
@@ -99,14 +99,6 @@
       "last_seen": "2026-10-26",
       "category": "device"
     },
-    "device_samsung_google_intelligent_eyewear_unpacked_jul22_2026": {
-      "title": "Samsung/GoogleがGalaxy UnpackedでIntelligent Eyewearの追加2フレームとWear OSジェスチャ操作を公開 秋発売に向け体験詳細を前進",
-      "source_name": "Samsung / Google Blog",
-      "source_url": "https://blog.google/products-and-platforms/platforms/android/galaxy-unpacked-2026/",
-      "first_reported": "2026-07-23",
-      "last_seen": "2026-09-25",
-      "category": "device"
-    },
     "market_xreal_aura_launch_credit_sold_out_priority_deposit_aug25_2026": {
       "title": "XREAL AURA公式ページでLaunch Credit完売とPriority Deposit導線を掲出し 予約フローが$199の次段階へ進んだ",
       "source_name": "XREAL",
@@ -163,14 +155,6 @@
       "last_seen": "2026-10-14",
       "category": "sdk"
     },
-    "newsroom.snap.com/specs-for-enterprise": {
-      "title": "SnapがSalesforce・AWS・NVIDIA等と企業向け提携を発表",
-      "source_name": "Snap Newsroom",
-      "source_url": "https://newsroom.snap.com/specs-for-enterprise",
-      "first_reported": "2026-09-17",
-      "last_seen": "2026-09-25",
-      "category": "partnership"
-    },
     "developer.apple.com/documentation/visionos-release-notes/visionos-27_2-release-notes": {
       "title": "AppleがvisionOS 27.2 beta 2（24N5093f）を公開",
       "source_name": "Apple Developer",
@@ -201,14 +185,6 @@
       "source_url": "https://developers.meta.com/blog/meta-connect-recap-ai-glasses/",
       "first_reported": "2026-09-25",
       "last_seen": "2026-09-30",
-      "category": "sdk"
-    },
-    "developers.meta.com/blog/meta-connect-recap-start-building-the-future-of-vr/": {
-      "title": "Meta VR Glasses向けv207 SDKとUnity開発条件を公開",
-      "source_name": "Meta for Developers",
-      "source_url": "https://developers.meta.com/blog/meta-connect-recap-start-building-the-future-of-vr/",
-      "first_reported": "2026-09-25",
-      "last_seen": "2026-09-25",
       "category": "sdk"
     },
     "recalls-rappels.canada.ca/fr/avis-rappel/lunettes-intelligentes-inmo-air3-rappelees-en-raison-risque-brulure": {
@@ -706,6 +682,22 @@
       "first_reported": "2026-12-23",
       "last_seen": "2026-12-23",
       "category": "market"
+    },
+    "www.droid-life.com/2026/12/22/google-sends-another-fresh-intelligent-eyewear-update/": {
+      "title": "Intelligent Eyewearに安定性改善のファームウェア更新を確認",
+      "source_name": "Droid Life",
+      "source_url": "https://www.droid-life.com/2026/12/22/google-sends-another-fresh-intelligent-eyewear-update/",
+      "first_reported": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "category": "sdk"
+    },
+    "support.apple.com/en-ug/150292": {
+      "title": "AppleがvisionOS 27.3.1を公開し証明書検証とPrivate Relayの問題を修正",
+      "source_name": "Apple Support",
+      "source_url": "https://support.apple.com/en-ug/150292",
+      "first_reported": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "category": "sdk"
     }
   }
 }
