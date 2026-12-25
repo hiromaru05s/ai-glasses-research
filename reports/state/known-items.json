@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "last_biweekly": "2026-05-04",
   "items": {
     "www.techradar.com/computing/virtual-reality-augmented-reality/xreal-aura-wired-android-xr-glasses-review": {
@@ -74,14 +74,6 @@
       "first_reported": "2026-10-23",
       "last_seen": "2026-10-23",
       "category": "sdk"
-    },
-    "partnership_snap_qualcomm_snapdragon_xr_multiyear": {
-      "title": "Snap(Specs Inc.)×Qualcomm 複数年Snapdragon XR戦略提携",
-      "source_name": "Snap Newsroom",
-      "source_url": "https://newsroom.snap.com/snap-qualcomm-strategic-collaboration-specs-2026",
-      "first_reported": "2026-04-12",
-      "last_seen": "2026-09-26",
-      "category": "partnership"
     },
     "device_xreal_aura_reservations_open_jun16_2026": {
       "title": "XREAL AURAが予約開始 70度OSTとGemini搭載のAndroid XR有線グラスを今秋投入 予約$99/本体上限$1,500",
@@ -202,14 +194,6 @@
       "first_reported": "2026-09-26",
       "last_seen": "2026-09-27",
       "category": "device"
-    },
-    "www.aboutamazon.com/news/transportation/smart-glasses-amazon-delivery-drivers": {
-      "title": "Amazonが配送グラス年内5000台追加と2027年末2万台超への拡大計画を公表",
-      "source_name": "About Amazon",
-      "source_url": "https://www.aboutamazon.com/news/transportation/smart-glasses-amazon-delivery-drivers",
-      "first_reported": "2026-09-26",
-      "last_seen": "2026-09-26",
-      "category": "market"
     },
     "prismml.com/news/prismml-brings-1-bit-bonsai-models-to-ai-smart-glasses-powered-by-snapdragon": {
       "title": "PrismMLがAR1搭載グラスで1ビット視覚言語AIのローカル動作を実演",
@@ -698,6 +682,14 @@
       "first_reported": "2026-12-24",
       "last_seen": "2026-12-24",
       "category": "sdk"
+    },
+    "www.prnewswire.com/news-releases/scouter-lab-to-demo-clip-on-ai-display-for-prescription-glasses-at-ces-2027-302966932.html": {
+      "title": "Scouter Labが眼鏡装着型AI表示試作機をCES 2027で実演へ",
+      "source_name": "Scouter Lab / PR Newswire",
+      "source_url": "https://www.prnewswire.com/news-releases/scouter-lab-to-demo-clip-on-ai-display-for-prescription-glasses-at-ces-2027-302966932.html",
+      "first_reported": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "category": "device"
     }
   }
 }
