@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "last_biweekly": "2026-05-04",
   "items": {
     "www.techradar.com/computing/virtual-reality-augmented-reality/xreal-aura-wired-android-xr-glasses-review": {
@@ -131,14 +131,6 @@
       "last_seen": "2026-09-30",
       "category": "sdk"
     },
-    "newsroom.snap.com/making-computing-more-human-with-specs": {
-      "title": "SnapがSPECS通信ケースと体験会、通信料金を発表",
-      "source_name": "Snap Newsroom",
-      "source_url": "https://newsroom.snap.com/making-computing-more-human-with-specs",
-      "first_reported": "2026-09-17",
-      "last_seen": "2026-09-27",
-      "category": "device"
-    },
     "newsroom.snap.com/introducing-specs-intelligence": {
       "title": "SPECS Intelligenceが米国iOSプレビューを開始",
       "source_name": "Snap Newsroom",
@@ -179,22 +171,6 @@
       "last_seen": "2026-09-30",
       "category": "sdk"
     },
-    "recalls-rappels.canada.ca/fr/avis-rappel/lunettes-intelligentes-inmo-air3-rappelees-en-raison-risque-brulure": {
-      "title": "INMO AIR3の過熱リコール 使用停止とFW3.16更新を当局が案内",
-      "source_name": "Health Canada",
-      "source_url": "https://recalls-rappels.canada.ca/fr/avis-rappel/lunettes-intelligentes-inmo-air3-rappelees-en-raison-risque-brulure",
-      "first_reported": "2026-09-26",
-      "last_seen": "2026-09-27",
-      "category": "regulation"
-    },
-    "www.alibabacloud.com/blog/alibaba-unveils-agentic-computer-ai-wearables-and-more-at-2026-apsara-conference_603599": {
-      "title": "AlibabaがQwen Glasses N1シリーズとProの視線追跡・虹彩決済を発表",
-      "source_name": "Alibaba Cloud Community",
-      "source_url": "https://www.alibabacloud.com/blog/alibaba-unveils-agentic-computer-ai-wearables-and-more-at-2026-apsara-conference_603599",
-      "first_reported": "2026-09-26",
-      "last_seen": "2026-09-27",
-      "category": "device"
-    },
     "prismml.com/news/prismml-brings-1-bit-bonsai-models-to-ai-smart-glasses-powered-by-snapdragon": {
       "title": "PrismMLがAR1搭載グラスで1ビット視覚言語AIのローカル動作を実演",
       "source_name": "PrismML",
@@ -210,14 +186,6 @@
       "first_reported": "2026-09-27",
       "last_seen": "2026-10-04",
       "category": "partnership"
-    },
-    "omdia.tech.informa.com/pr/2026/sep/global-ai-glasses-shipments-more-than-doubled-in-1h26-hitting-a-record-4point2-million": {
-      "title": "Omdiaが2026年上期AIグラス出荷420万台・127%増を公表",
-      "source_name": "Omdia",
-      "source_url": "https://omdia.tech.informa.com/pr/2026/sep/global-ai-glasses-shipments-more-than-doubled-in-1h26-hitting-a-record-4point2-million",
-      "first_reported": "2026-09-27",
-      "last_seen": "2026-09-27",
-      "category": "market"
     },
     "counterpointresearch.com/en/insights/global-ai-glasses-shipments-surge-263-percent-yoy-with-display-less-ai-glasses": {
       "title": "Counterpointが上期AIグラス263%増を公表、RokidはAR＆AI区分41%と発表",
@@ -689,6 +657,22 @@
       "source_url": "https://www.prnewswire.com/news-releases/scouter-lab-to-demo-clip-on-ai-display-for-prescription-glasses-at-ces-2027-302966932.html",
       "first_reported": "2026-12-25",
       "last_seen": "2026-12-25",
+      "category": "device"
+    },
+    "www.investing.com/news/stock-market-news/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands-5103755": {
+      "title": "オランダ裁判所がMetaグラス販売停止を命じる暫定判断",
+      "source_name": "Reuters",
+      "source_url": "https://www.investing.com/news/stock-market-news/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands-5103755",
+      "first_reported": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "category": "regulation"
+    },
+    "www.globenewswire.com/news-release/2026/12/21/3424885/8267/en/himax-to-showcase-ultralow-power-always-on-wiseeye-ai-smart-glasses-innovations-and-automotive-display-leadership-at-ces-2027.html": {
+      "title": "HimaxがCES 2027でWiseEye AIとAR用LCoSを実演へ",
+      "source_name": "Himax / GlobeNewswire",
+      "source_url": "https://www.globenewswire.com/news-release/2026/12/21/3424885/8267/en/himax-to-showcase-ultralow-power-always-on-wiseeye-ai-smart-glasses-innovations-and-automotive-display-leadership-at-ces-2027.html",
+      "first_reported": "2026-12-26",
+      "last_seen": "2026-12-26",
       "category": "device"
     }
   }
